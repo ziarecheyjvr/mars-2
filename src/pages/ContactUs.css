@@ -1,0 +1,95 @@
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 3rem;
+  align-items: start;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.estimate-form-container h2 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.pricing-card h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: var(--dark);
+  border-bottom: 2px solid var(--primary-red);
+  padding-bottom: 0.5rem;
+  display: inline-block;
+}
+
+.pricing-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.pricing-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  color: var(--gray-dark);
+}
+
+.pricing-list li:last-child {
+  border-bottom: none;
+}
+
+.pricing-warranty {
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.pricing-warranty em {
+  font-size: 0.85rem;
+  color: var(--primary-red);
+  font-style: normal;
+}
+
+.trust-card {
+  margin-top: 2rem;
+  background-color: var(--gray-light);
+}
+
+.trust-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.trust-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.trust-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.95rem;
+  color: var(--gray-dark);
+}
+
+.trust-icon {
+  color: var(--primary-red);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+@media (max-width: 992px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
